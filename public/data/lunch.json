@@ -1,4 +1,35 @@
 {
-    "last_updated": "2026-11-29 10:51:28",
-    "items": []
+    "last_updated": "2026-11-30 11:09:33",
+    "items": [
+        {
+            "category": "主食",
+            "name": "胚芽飯",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1509074610361893"
+        },
+        {
+            "category": "主菜",
+            "name": "複方茶香家常滷腱肉鵪鶉蛋",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1774853244000268"
+        },
+        {
+            "category": "副菜",
+            "name": "熱炒調理雞絲青木瓜",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1793157601008673"
+        },
+        {
+            "category": "蔬菜",
+            "name": "開陽山東白",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1793157601008674"
+        },
+        {
+            "category": "湯品",
+            "name": "蕃茄蛋花湯",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1790753363050226"
+        },
+        {
+            "category": "附餐",
+            "name": "鮮乳",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1449102820125474"
+        }
+    ]
 }
