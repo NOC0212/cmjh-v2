@@ -1,30 +1,30 @@
 {
-    "last_updated": "2026-12-08 15:25:40",
+    "last_updated": "2026-12-09 14:28:52",
     "items": [
         {
             "category": "主食",
-            "name": "緩升糖高纖飯",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796022951073636"
+            "name": "義大利肉醬麵",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1410925244156509"
         },
         {
             "category": "主菜",
-            "name": "高鈣咖哩雞腿",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796022952073637"
-        },
-        {
-            "category": "副菜",
-            "name": "護眼乳酪彩蛋",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796022952073638"
+            "name": "鹽酥雞",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796022952067284"
         },
         {
             "category": "蔬菜",
-            "name": "增高魚蝦菠菜",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796022952073639"
+            "name": "地瓜薯條",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796022952067285"
         },
         {
             "category": "湯品",
-            "name": "增肌味噌魚湯",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796022952073640"
+            "name": "枸杞蛋花湯",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796022952067286"
+        },
+        {
+            "category": "附餐",
+            "name": "國產豆奶",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1759469191048385"
         }
     ]
 }
