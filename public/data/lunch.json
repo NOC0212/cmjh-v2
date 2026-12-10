@@ -1,30 +1,30 @@
 {
-    "last_updated": "2026-12-09 14:28:52",
+    "last_updated": "2026-12-10 18:10:55",
     "items": [
         {
             "category": "主食",
-            "name": "義大利肉醬麵",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1410925244156509"
+            "name": "糙米飯",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1409626202144959"
         },
         {
             "category": "主菜",
-            "name": "鹽酥雞",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796022952067284"
+            "name": "桂冠沙拉滑蛋玉米",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1760074705020009"
+        },
+        {
+            "category": "副菜",
+            "name": "韓式炒年糕",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1779775725012589"
         },
         {
             "category": "蔬菜",
-            "name": "地瓜薯條",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796022952067285"
+            "name": "雙色翡翠",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1763970600014849"
         },
         {
             "category": "湯品",
-            "name": "枸杞蛋花湯",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796022952067286"
-        },
-        {
-            "category": "附餐",
-            "name": "國產豆奶",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1759469191048385"
+            "name": "關東煮",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1421895205126338"
         }
     ]
 }
