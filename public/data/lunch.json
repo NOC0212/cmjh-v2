@@ -1,30 +1,35 @@
 {
-    "last_updated": "2026-12-10 18:10:55",
+    "last_updated": "2026-12-11 19:24:42",
     "items": [
         {
             "category": "主食",
-            "name": "糙米飯",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1409626202144959"
+            "name": "小米飯",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1409627020151003"
         },
         {
             "category": "主菜",
-            "name": "桂冠沙拉滑蛋玉米",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1760074705020009"
+            "name": "打拋豬",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1413871940174074"
         },
         {
             "category": "副菜",
-            "name": "韓式炒年糕",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1779775725012589"
+            "name": "醬煨洋芋炒清雞絲",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1760074642023428"
         },
         {
             "category": "蔬菜",
-            "name": "雙色翡翠",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1763970600014849"
+            "name": "豆干白花椰",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1761709649096456"
         },
         {
             "category": "湯品",
-            "name": "關東煮",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1421895205126338"
+            "name": "米素豆腐湯",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796022953069177"
+        },
+        {
+            "category": "附餐",
+            "name": "佛利蒙柑",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796022953069178"
         }
     ]
 }
