@@ -1,5 +1,45 @@
 [
     {
+        "date": "2026-12-12",
+        "category": "宣導",
+        "source": "輔導室",
+        "title": "國三學生志願選填適性輔導說明會（簡報）",
+        "url": "https://www.cmjh.tn.edu.tw/modules/school/index.php?department_id=5&zone_id=0&page_id=39&content_id=1225&type=news&from_op=all_news",
+        "content": "<div class=\"flex-items\" id=\"print_content\">\n<p><span style=\"font-size: 1.667rem;\"><strong>【國三學生志願選填適性輔導說明會】</strong></span></p>\n<p>國三的孩子們即將面對分流的抉擇，該如何選填志願序才能適性發展？</p>\n<p>又要注意哪些狀況避免操作失誤？</p>\n<p> </p>\n<p>徵得志願選填輔導講師們的同意，提供以下簡報內容檔供家長及同學參閱！</p>\n<p>也請家長安心，孩子自己應當最清楚規則細節，學習做出最適合的選擇！</p>\n<p>再次感謝用心的家長們～</p>\n<p>陪伴孩子走過國中青春成長期，也陪伴孩子面對會考壓力來襲，</p>\n<p>當個讓孩子安心前行的守護者！</p>\n<p><img alt=\"\" class=\"img-fluid\" role=\"presentation\" src=\"https://www.cmjh.tn.edu.tw/uploads/school/image/5/39/115%E8%87%BA%E5%8D%97%E5%8D%80%E6%A8%A1%E6%93%AC%E5%BF%97%E9%A1%98%E9%81%B8%E5%A1%AB%E5%AE%B6%E9%95%B7%E6%8C%87%E5%8D%97.jpg\" style=\"width: 640px; height: 360px;\"/></p>\n<p><img alt=\"\" class=\"img-fluid\" role=\"presentation\" src=\"https://www.cmjh.tn.edu.tw/uploads/school/image/5/39/%E5%9C%8B%E4%B8%89%E5%BF%97%E9%A1%98%E9%81%B8%E5%A1%AB%E6%97%A5%E6%9C%9F.jpg\" style=\"width: 640px; height: 360px;\"/></p>\n<div class=\"my-3\"><div style=\"clear:both;\"></div></div>\n</div>",
+        "attachments": [
+            {
+                "name": "國三志願選填注意事項_崇明輔導室.pdf",
+                "link": "https://www.cmjh.tn.edu.tw/modules/school/index.php?op=tufdl&fn=國三志願選填注意事項_崇明輔導室.pdf&files_sn=1085"
+            },
+            {
+                "name": "國中學生生涯發展紀錄手冊.pdf",
+                "link": "https://www.cmjh.tn.edu.tw/modules/school/index.php?op=tufdl&fn=國中學生生涯發展紀錄手冊.pdf&files_sn=1086"
+            },
+            {
+                "name": "國中升五專升學管道與時程.pdf",
+                "link": "https://www.cmjh.tn.edu.tw/modules/school/index.php?op=tufdl&fn=國中升五專升學管道與時程.pdf&files_sn=1087"
+            },
+            {
+                "name": "115臺南區高中職五專學校科系一覽表_輔導室整理.pdf",
+                "link": "https://www.cmjh.tn.edu.tw/modules/school/index.php?op=tufdl&fn=115臺南區高中職五專學校科系一覽表_輔導室整理.pdf&files_sn=1088"
+            }
+        ]
+    },
+    {
+        "date": "2026-11-27",
+        "category": "行政",
+        "source": "輔導室",
+        "title": "臺南市116學年度國民中學英語文學術性向資優學生鑑定安置計畫",
+        "url": "https://www.cmjh.tn.edu.tw/modules/school/index.php?department_id=5&zone_id=0&page_id=39&content_id=1134&type=news&from_op=all_news",
+        "content": "<div class=\"flex-items\" id=\"print_content\">\n<h3><strong><span style=\"font-size: 1.333rem;\">臺南市116學年度國民中學英語文學術性向資優鑑定</span></strong></h3>\n<ul class=\"list-unstyled\">\n<li>一、報名日期：115年12月28日星期一上午9時起至116年1月6日星期三下午4時止（繳費於當日晚間11時59分截止）</li>\n<li>二、報名方式：以單一身分驗證帳號 OpenID，登入<a href=\"https://gti.tn.edu.tw/modules/identify/index.php?id=31\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"另開新視窗\">臺南市資賦優異學生鑑定報名系統</a></li>\n<li>三、詳細內容參閱簡章及<a href=\"https://gerc.tn.edu.tw/\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"另開新視窗\">臺南市資賦優異教育資源中心</a></li>\n</ul>\n<p><img alt=\"\" class=\"img-fluid\" role=\"presentation\" src=\"https://www.cmjh.tn.edu.tw/uploads/school/image/5/39/115%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE%E6%97%A5%E7%A8%8B.png\" style=\"float: left; width: 800px; height: 1131px;\"/></p>\n<div class=\"my-3\"><div style=\"clear:both;\"></div></div>\n</div>",
+        "attachments": [
+            {
+                "name": "臺南市116學年度國民中學英語文學術性向資優學生鑑定安置計畫.pdf",
+                "link": "https://www.cmjh.tn.edu.tw/modules/school/index.php?op=tufdl&fn=臺南市116學年度國民中學英語文學術性向資優學生鑑定安置計畫.pdf&files_sn=1030"
+            }
+        ]
+    },
+    {
         "date": "2026-12-11",
         "category": "研習",
         "source": "教務處",
@@ -251,29 +291,6 @@
             {
                 "name": "附件2-臺南場實施計畫.pdf",
                 "link": "https://www.cmjh.tn.edu.tw/modules/school/index.php?op=tufdl&fn=附件2-臺南場實施計畫.pdf&files_sn=1062"
-            }
-        ]
-    },
-    {
-        "date": "2026-12-04",
-        "category": "競賽",
-        "source": "教務處",
-        "title": "台南市第67屆公私立國民中小學科學展覽會重要時程",
-        "url": "https://www.cmjh.tn.edu.tw/modules/school/index.php?department_id=2&zone_id=0&page_id=12&content_id=1198&type=news&from_op=all_news",
-        "content": "<div class=\"flex-items\" id=\"print_content\">\n<h3>說明</h3>\n<p>    1.依據本局115年12月2日召開之「臺南市第67屆公私立中小學科學展覽會人力配置會議紀錄」決議事項辦理。</p>\n<p>    2.本市第67屆公私立國民中小學科學展覽會重要時程如下：</p>\n<p>       市科展開始報名日：116年3月5日（星期五）。</p>\n<p>       參賽作品初審：116年4月7日（星期三）。</p>\n<p>       複審參展作品說明板布置日：116年4月21日（星期三）。</p>\n<p>       安全審查：116年4月21日（星期三）。</p>\n<p>       安全審查修正日：116年4月22日（星期四）。</p>\n<p>       參賽作品複審：116年4月23日（星期五）。</p>\n<p>       複審參展作品拆件日：116年4月26日（星期一）。</p>\n<p>    3.請欲參與科展學生先行預作準備。 </p>\n</div>",
-        "attachments": []
-    },
-    {
-        "date": "2026-12-04",
-        "category": "研習",
-        "source": "教務處",
-        "title": "116年「素養導向課室評量資源建置暨推廣計畫」素養導向評量應用研習資訊",
-        "url": "https://www.cmjh.tn.edu.tw/modules/school/index.php?department_id=2&zone_id=0&page_id=12&content_id=1197&type=news&from_op=all_news",
-        "content": "<div class=\"flex-items\" id=\"print_content\">\n<p>一、依據國立臺灣師範大學115年12月1日師大心測中字第1151034298號函辦理。</p>\n<p>二、該校心理與教育測驗研究發展中心（以下簡稱心測中心）受教育部國民及學前教育署委託，辦理「素養導向課室評量資源建置暨推廣計畫」。為推廣素養導向課室評量示例之運用方法，及十二年國教課程綱要之素養導向評量理念，爰訂於116年1月22日至1月27日期間辦理旨揭研習。</p>\n<p>三、本次研習實施計畫如附件1，重要訊息如下：</p>\n<ul class=\"list-unstyled\">\n<li class=\"ms-3\"><strong>(一) 辦理科目與日期：</strong>\n<div class=\"table-responsive\">\n<table class=\"table table-bordered mt-2\">\n<caption style=\"caption-side: top;\">研習場次與科目表</caption>\n<thead>\n<tr>\n<th scope=\"col\">場次</th>\n<th scope=\"col\">日期</th>\n<th scope=\"col\">研習科目</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>高雄場次</td>\n<td>116年1月22日</td>\n<td>國小英語文、國小自然科學、國小社會、國中國語文、國中英語文、國中小體育。</td>\n</tr>\n<tr>\n<td>高雄場次</td>\n<td>116年1月25日</td>\n<td>國小國語文、國小數學、國中數學、國中自然科學。</td>\n</tr>\n<tr>\n<td>臺北場次</td>\n<td>116年1月27日</td>\n<td>國中健康教育。</td>\n</tr>\n</tbody>\n</table>\n</div>\n</li>\n<li class=\"ms-3\"><strong>(二) 對象：</strong>全國國民中小學教師、師資培育生及其他教育人員，皆可報名。</li>\n<li class=\"ms-3\"><strong>(三) 課程安排：</strong>詳附件1。</li>\n<li class=\"ms-3\"><strong>(四) 報名方式：</strong>\n<ol>\n<li>在職教師請登入<a href=\"https://inservice.edu.tw\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"另開新視窗\">全國教師在職進修網</a>報名，課程代碼及報名截止日詳附件1。</li>\n<li>非在職教師、師資培育生或無需研習時數者，請於報名期間透過<a href=\"https://forms.gle/qzSbJyS5QCiy5pFh6\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"另開新視窗\">研習報名表單</a>完成報名。</li>\n</ol>\n</li>\n<li class=\"ms-3\"><strong>(五) 地點：</strong>\n<ol>\n<li>臺北場次：中國文化大學推廣教育部大安分部（臺北市大安區和平東路一段155號）。</li>\n<li>高雄場次：國立高雄科技大學建工校區（高雄市三民區建工路415號）。</li>\n</ol>\n</li>\n<li class=\"ms-3\"><strong>(六) 研習時數：</strong>報名本研習課程且全程參與者，核予6小時研習時數。非在職教師無核予研習時數。未全程參與之教師將依實際出席情況彈性核予研習時數（心測中心具研習時數認定權）。師資培育生如需研習時數，請攜帶師培中心紙本文件與會並自行填寫內容，由承辦單位簽章認定，研習結束後不予認定。</li>\n<li class=\"ms-3\"><strong>(七) 其他：</strong>\n<ol>\n<li>本研習免費參與並提供午餐。與會者需攜帶筆記型電腦，以利研習課程進行。交通差旅事宜係依國內出差旅費報支要點，由與會者之各地主管機關或任職單位本於職權認定是否支應。</li>\n<li>行前通知或活動異動，將於各場次前三個工作天以電子郵件寄送，敬請報名者密切留意個人電子郵件信箱。</li>\n</ol>\n</li>\n</ul>\n<p>四、請鼓勵所屬教師及國教輔導團員報名，並核予所屬參加教師公假及協助課務調整。</p>\n<p>五、相關問題請洽該校心測中心承辦人員：蘇小姐，電話：(02)2362-0770分機233；電子郵件：yichsu@rcpet.ntnu.edu.tw。</p>\n<div class=\"my-3\"><div style=\"clear:both;\"></div></div>\n</div>",
-        "attachments": [
-            {
-                "name": "116年素養導向課室評量資源建置暨推廣計畫.pdf",
-                "link": "https://www.cmjh.tn.edu.tw/modules/school/index.php?op=tufdl&fn=116年素養導向課室評量資源建置暨推廣計畫.pdf&files_sn=1059"
             }
         ]
     }
