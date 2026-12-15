@@ -1,4 +1,30 @@
 {
-    "last_updated": "2026-12-13 17:27:49",
-    "items": []
+    "last_updated": "2026-12-15 23:55:58",
+    "items": [
+        {
+            "category": "主食",
+            "name": "燕麥飯",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1409627020150992"
+        },
+        {
+            "category": "主菜",
+            "name": "滷雞腿",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1471998782311970"
+        },
+        {
+            "category": "副菜",
+            "name": "蔥明鮪魚菜",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796022981069262"
+        },
+        {
+            "category": "蔬菜",
+            "name": "有機黑葉白菜",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1480662293330983"
+        },
+        {
+            "category": "湯品",
+            "name": "香菇貢丸湯",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1787807932007501"
+        }
+    ]
 }
