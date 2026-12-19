@@ -1,35 +1,4 @@
 {
-    "last_updated": "2026-12-18 09:15:16",
-    "items": [
-        {
-            "category": "主食",
-            "name": "小米飯",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1409627020151003"
-        },
-        {
-            "category": "主菜",
-            "name": "豉汁軟排骨",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1761709699074295"
-        },
-        {
-            "category": "副菜",
-            "name": "冰烤地瓜",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1774853291096671"
-        },
-        {
-            "category": "蔬菜",
-            "name": "蒜香枸杞高麗",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796022983073725"
-        },
-        {
-            "category": "湯品",
-            "name": "香菇雞湯",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1413871776173372"
-        },
-        {
-            "category": "附餐",
-            "name": "優酪乳",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1409626202144986"
-        }
-    ]
+    "last_updated": "2026-12-19 09:02:53",
+    "items": []
 }
