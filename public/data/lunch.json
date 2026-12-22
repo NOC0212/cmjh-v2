@@ -1,35 +1,30 @@
 {
-    "last_updated": "2026-12-21 08:56:17",
+    "last_updated": "2026-12-22 11:03:44",
     "items": [
         {
             "category": "主食",
-            "name": "胚芽飯",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1509074610361893"
+            "name": "燕麥飯",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1409627020150992"
         },
         {
             "category": "主菜",
-            "name": "沙茶翠玉肉片",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1774853267086686"
+            "name": "照燒雞丁",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1409627020151021"
         },
         {
             "category": "副菜",
-            "name": "黃金泡菜寬粉",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1763970624009929"
+            "name": "客家小炒",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1411369448268229"
         },
         {
             "category": "蔬菜",
-            "name": "烤麩絲瓜",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796023019067491"
+            "name": "有機小白菜",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1761709648073528"
         },
         {
             "category": "湯品",
-            "name": "海芽蛋花湯",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1458889021135534"
-        },
-        {
-            "category": "附餐",
-            "name": "香蕉",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1410407383153087"
+            "name": "紅豆雙色湯圓",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1768891690035482"
         }
     ]
 }
