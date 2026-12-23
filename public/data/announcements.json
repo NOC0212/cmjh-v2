@@ -14,6 +14,20 @@
         ]
     },
     {
+        "date": "2026-12-23",
+        "category": "宣導",
+        "source": "教務處",
+        "title": "臺南區高級中等學校免試入學116學年度志願選填期程",
+        "url": "https://www.cmjh.tn.edu.tw/modules/school/index.php?department_id=2&zone_id=0&page_id=12&content_id=1244&type=news&from_op=all_news",
+        "content": "<div class=\"flex-items\" id=\"print_content\">\n<div class=\"container\">\n<h3 class=\"mb-3\">志願選填時間</h3>\n<ul class=\"list-group mb-4\">\n<li class=\"list-group-item\"><strong>1. 第一次模擬志願選填：</strong>12/30(三)中午12點至1/05(二)下午5時前(共七天，三個半工作天)。<br/>\n<span class=\"text-muted\">※ 此次請跟著導師進電腦教室之班級選填時間完成。</span></li>\n<li class=\"list-group-item\"><strong>2. 第二次模擬志願選填：</strong>4/02(四)中午12點至4/06(二)下午5時前(共五天)。4/6為補假放假。<br/>\n<span class=\"text-muted\">※ 務必於星期日晚上八點前完成第一次儲存，仍可繼續選填至最後截止時間。</span></li>\n<li class=\"list-group-item\"><strong>3. 正式志願選填：</strong>6/18(五)中午12點至6/22(二)下午5時前(共五天)。6/23領選填單，6/24繳單。<br/>\n<span class=\"text-muted\">※ 務必於星期日晚上八點前完成第一次儲存，仍可繼續選填至最後截止時間。</span></li>\n</ul>\n<h3 class=\"mb-3\">網站位址</h3>\n<ul class=\"mb-4\">\n<li><a href=\"https://tn.entry.edu.tw\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"另開新視窗\">臺南區高級中等學校免試入學作業平臺</a></li>\n<li>直接上崇明國中網頁，於網頁右下方點選「升學相關-臺南區免試入學作業平台」。</li>\n</ul>\n<h3 class=\"mb-3\">操作方式</h3>\n<ol class=\"mb-4\">\n<li>點選<strong>【臺南區免試入學系統】</strong>→<strong>【登入】</strong>→<strong>【集體報名學生】</strong>→選學校<strong>【崇明國中】</strong>→填入<strong>【帳號、密碼、驗證碼】</strong>→<strong>【登入】</strong>。</li>\n<li>學生登入帳號密碼：\r\n\t<ul>\n<li><strong>【帳號】：</strong>學號</li>\n<li><strong>【密碼】：</strong>身分證最後4碼 + 生日之月和日4碼，共8碼。</li>\n</ul>\n<p class=\"text-danger\">※ 一定要更改密碼，如果萬一忘記了，請找導師幫你還原預設密碼，密碼會回到原始的身分證最後4碼 + 生日之月和日4碼。</p>\n</li>\n<li>第一次進入平台後，會出現【資訊安全宣告】，請勾選【我已閱讀並接受上述內容】，然後完成【適性輔導問卷調查】，才可以執行選填志願功能。</li>\n<li>要了解自己的分數，可以點選【志願選填相關作業】 / 【基本資料及超額比序積分資料查詢】，會出現「學生基本資料及超額比序積分資料表」。</li>\n</ol>\n<h3 class=\"mb-3\">選填注意事項</h3>\n<ol class=\"mb-4\">\n<li>每一志願序至多可選填 3 校為一群組，其志願序積分相同。</li>\n<li>同一志願序學校，如有多科別(普通科以外)，其積分視為同一志願序，其積分相同。</li>\n<li>同一學校若中間隔有其他志願，第二次選填會視為不同志願序，積分會降一級。</li>\n<li>第 6 志願序後(含第 6 志願)的志願選填以「校+科」為單位，以 7 分計。</li>\n<li>建議選填過程，每隔一段時間按下<strong>「儲存志願」</strong>按鈕，以避免停電等情況導致所選志願遺失。</li>\n<li>選填完畢，務必按下<strong>「儲存志願」</strong>按鈕，並至「查詢我的志願資料」頁面確認選擇志願及排序。</li>\n<li>志願選填開放期間，可無限次修改志願及變更順序，但修改完務必按下<strong>「儲存志願」</strong>按鈕。</li>\n<li>安全性考量，在選填志願期間若要離開位置，務必先登出系統。</li>\n<li>分發方式：若學生錄取多科系，則以學生選填志願為第一優先考量（第一志願優先分發，超出後再以分數高低篩選），並非以學生分數最高之錄取科系為最優先錄取。</li>\n<li>一般志願顯示為黑色，進修學校志願顯示為紅色，請務必看清楚。</li>\n</ol>\n</div>\n<div class=\"my-3\"><div style=\"clear:both;\"></div></div>\n</div>",
+        "attachments": [
+            {
+                "name": "高中職志願選填模擬及免試入學說明事項.pdf",
+                "link": "https://www.cmjh.tn.edu.tw/modules/school/index.php?op=tufdl&fn=高中職志願選填模擬及免試入學說明事項.pdf&files_sn=1112"
+            }
+        ]
+    },
+    {
         "date": "2026-12-21",
         "category": "行政",
         "source": "人事室",
@@ -231,31 +245,5 @@
         "url": "https://www.cmjh.tn.edu.tw/modules/school/index.php?department_id=5&zone_id=0&page_id=39&content_id=1146&type=news&from_op=all_news",
         "content": "<div class=\"flex-items\" id=\"print_content\">\n<p> </p>\n<h3 class=\"text-primary\">【親職講座邀請】在青春期的風暴裡，我們一起練習好好說話</h3>\n<p>孩子進入國中後，是不是覺得他們的話變少了、門關得更緊了，有時候明明是出於關心，一開口卻變成了爭執？面對正值青春期的孩子，家長的無力與焦慮，我們都懂。</p>\n<p>本校輔導室特別邀請到深受無數家長與青少年信賴的知名諮商心理師——<strong>胡展誥心理師</strong>蒞校演講！</p>\n<p>胡心理師擅長以溫暖、幽默且貼近生活的視角，帶領父母看見孩子行為背後的真實需求，找到不傷感情、又能有效溝通的教養之道。</p>\n<p>邀請您給自己一個放鬆充電的時段，讓我們一起學習如何陪伴孩子走過青春期的迷惘，成為彼此最溫暖的依靠！</p>\n<div class=\"card mb-3\">\n<div class=\"card-body\">\n<ul class=\"list-unstyled mb-0\">\n<li><strong>講座時間：</strong>12/19(六) 09:00 - 11:30</li>\n<li><strong>講座地點：</strong>本校三樓會議室</li>\n<li><strong>主講人：</strong>胡展誥諮商心理師（暢銷書《情緒流動》、《說不出口的更需要被聽懂》作者）</li>\n<li><strong>講題：</strong>情緒辨識與安頓-青少年的情緒輔導</li>\n<li><strong>報名方式：</strong><a href=\"https://forms.gle/nh6xPc8fy8YGfjNi8\">線上報名表單（另開新視窗）</a></li>\n</ul>\n</div>\n</div>\n<p>誠摯邀請各位家長踴躍報名參加，讓我們一起在教養的路上不孤單！</p>\n<div id=\"gtx-trans\" style=\"position: absolute; left: -20px; top: -26.4px;\">\n<div class=\"gtx-trans-icon\"> </div>\n</div>\n<div class=\"my-3\"><div style=\"clear:both;\"></div></div>\n</div>",
         "attachments": []
-    },
-    {
-        "date": "2026-12-14",
-        "category": "一般",
-        "source": "人事室",
-        "title": "轉知行政院修正「行政院與所屬中央及地方各機關聘僱人員給假辦法」第3條、第9條，業經行政院於115年12月9日修正發布，並自116年1月1日施行",
-        "url": "https://www.cmjh.tn.edu.tw/modules/school/index.php?department_id=6&zone_id=0&page_id=48&content_id=1226&type=news&from_op=all_news",
-        "content": "<div class=\"flex-items\" id=\"print_content\">\n<p> </p>\n<p>說明：依行政院115年12月9日院授人培字第11530308123號函辦理，並檢附原函、附件影本及修正重點圖卡各1份。</p>\n<div class=\"my-3\"><div style=\"clear:both;\"></div></div>\n</div>",
-        "attachments": [
-            {
-                "name": "行政院令1160101生效.pdf",
-                "link": "https://www.cmjh.tn.edu.tw/modules/school/index.php?op=tufdl&fn=行政院令1160101生效.pdf&files_sn=1089"
-            },
-            {
-                "name": "行政院與所屬中央及地方各機關聘僱人員給假辦法第三條第九條修正條文.pdf",
-                "link": "https://www.cmjh.tn.edu.tw/modules/school/index.php?op=tufdl&fn=行政院與所屬中央及地方各機關聘僱人員給假辦法第三條第九條修正條文.pdf&files_sn=1090"
-            },
-            {
-                "name": "行政院與所屬中央及地方各機關聘僱人員給假辦法第三條第九條修正條文對照表.pdf",
-                "link": "https://www.cmjh.tn.edu.tw/modules/school/index.php?op=tufdl&fn=行政院與所屬中央及地方各機關聘僱人員給假辦法第三條第九條修正條文對照表.pdf&files_sn=1091"
-            },
-            {
-                "name": "行政院與所屬中央及地方各機關聘僱人員給假辦法第三條第九條修正條文總說明.pdf",
-                "link": "https://www.cmjh.tn.edu.tw/modules/school/index.php?op=tufdl&fn=行政院與所屬中央及地方各機關聘僱人員給假辦法第三條第九條修正條文總說明.pdf&files_sn=1092"
-            }
-        ]
     }
 ]
