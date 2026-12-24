@@ -1,30 +1,35 @@
 {
-    "last_updated": "2026-12-23 09:58:23",
+    "last_updated": "2026-12-24 10:16:34",
     "items": [
         {
             "category": "主食",
-            "name": "中式香腸火腿高麗菜蛋炒飯",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796023022069573"
+            "name": "糙米飯",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1409626202144959"
         },
         {
             "category": "主菜",
-            "name": "cas調理翅小腿",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796023022069574"
+            "name": "茶碗蒸",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1787807990012241"
         },
         {
             "category": "副菜",
-            "name": "奇美紅豆包",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796023022069575"
+            "name": "麻婆豆腐",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1409627020150993"
+        },
+        {
+            "category": "蔬菜",
+            "name": "什錦高麗菜",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1421895206126381"
         },
         {
             "category": "湯品",
-            "name": "冬瓜文蛤湯",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796023022069576"
+            "name": "銀羅裙帶菜腐皮湯",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1763970600014850"
         },
         {
             "category": "附餐",
-            "name": "優格",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1761709761074840"
+            "name": "芭樂",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1411969807129367"
         }
     ]
 }
