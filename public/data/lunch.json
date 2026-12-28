@@ -1,4 +1,35 @@
 {
-    "last_updated": "2026-12-27 09:14:11",
-    "items": []
+    "last_updated": "2026-12-28 09:57:20",
+    "items": [
+        {
+            "category": "主食",
+            "name": "胚芽飯",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1509074610361893"
+        },
+        {
+            "category": "主菜",
+            "name": "馬鈴薯煨豬腱肉",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1774853263000292"
+        },
+        {
+            "category": "副菜",
+            "name": "牛排醬熱炒雞絲豆芽",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1763970671072193"
+        },
+        {
+            "category": "蔬菜",
+            "name": "雙色花椰",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1763970625072019"
+        },
+        {
+            "category": "湯品",
+            "name": "里港餛飩湯",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1763970621009892"
+        },
+        {
+            "category": "附餐",
+            "name": "葡萄",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1412553444122491"
+        }
+    ]
 }
