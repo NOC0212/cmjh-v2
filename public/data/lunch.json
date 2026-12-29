@@ -1,35 +1,30 @@
 {
-    "last_updated": "2026-12-28 09:57:20",
+    "last_updated": "2026-12-29 12:08:19",
     "items": [
         {
             "category": "主食",
-            "name": "胚芽飯",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1509074610361893"
+            "name": "燕麥飯",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1409627020150992"
         },
         {
             "category": "主菜",
-            "name": "馬鈴薯煨豬腱肉",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1774853263000292"
+            "name": "嫩燉味噌奶油雞腿丁",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1760074643019935"
         },
         {
             "category": "副菜",
-            "name": "牛排醬熱炒雞絲豆芽",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1763970671072193"
+            "name": "蠔油養生菇燜冬瓜",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1763970648014947"
         },
         {
             "category": "蔬菜",
-            "name": "雙色花椰",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1763970625072019"
+            "name": "有機小松菜",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1760074681018704"
         },
         {
             "category": "湯品",
-            "name": "里港餛飩湯",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1763970621009892"
-        },
-        {
-            "category": "附餐",
-            "name": "葡萄",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1412553444122491"
+            "name": "香菇蛋花湯",
+            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796023054074092"
         }
     ]
 }
