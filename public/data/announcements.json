@@ -37,6 +37,20 @@
         ]
     },
     {
+        "date": "2026-12-30",
+        "category": "一般",
+        "source": "學務處",
+        "title": "教育部青年發展署「 116年Young飛全球行動計畫」",
+        "url": "https://www.cmjh.tn.edu.tw/modules/school/index.php?department_id=3&zone_id=0&page_id=21&content_id=1272&type=news&from_op=all_news",
+        "content": "<div class=\"flex-items\" id=\"print_content\">\n<p>```html</p>\n<p>一.為培育國際事務及永續行動人才，該署鼓勵青年自主組隊提案，透過培訓、聯結國際組織及實踐臺灣在地行動，增進青年對國際事務及永續發展目標（SDGs)之認識，提升青年國際視野及行動實踐能力。</p>\n<p>二.申請資格：</p>\n<ul>\n<li>18至35歲具中華民國國籍之青年，以3至6人組隊提案。</li>\n<li>團隊中須至少3分之2具下列資格之青年\r\n\t<ul>\n<li>曾參與該署「Young飛全球行動計畫培訓營、青年百億海外圓夢基金計畫」、原住民族委員會「原住民族國際事務人才培訓計畫、國際原住民族青年論壇」、客家委員會「客家青（少）年國際事務訪問團」、外交部「國際青年大使交流計畫」完訓者。</li>\n<li>大專校院推薦曾參與該署「國際永續及社會創新人培育計畫」、「大學社會責任實踐計畫」之該校學生；曾修習國際事務、社會創新、永續發展或設計思考等相關學分課程之該校學生。</li>\n<li>團隊中須至少3分之1具全民英語能力分級檢定測驗中級以上（或其他同等英語語言檢定資格）或擬赴國家同等語言檢定資格。</li>\n<li>未曾獲本計畫績優團隊者。</li>\n<li>每人限參加1組團隊，每組團隊限提1案。</li>\n</ul>\n</li>\n</ul>\n<p>三、申請期間：自本簡章公告日起至116年3月12日（星期五）中午12時前，請至<em><a href=\"https://iyouth.yda.gov.tw/\">iYouth青年國際圓夢平臺</a></em>填寫報名資訊並上傳相關資料。如有其他疑問，請請逕洽工作小組。電話：02-77230826#1003張小姐或#1006賴小姐；</p>\n<p>電子郵件信箱：youngfly@ydayoungfly.info。</p>\n<p>四、檢附旨揭計畫申請簡章及宣傳文宣（EDM）各1份，相關資訊請參閱<em><a href=\"https://iyouth.yda.gov.tw/youngfly/index.php\">Young飛計畫專區</a></em>。</p>\n<div class=\"my-3\"><div style=\"clear:both;\"></div></div>\n</div>",
+        "attachments": [
+            {
+                "name": "申請簡章.pdf",
+                "link": "https://www.cmjh.tn.edu.tw/modules/school/index.php?op=tufdl&fn=申請簡章.pdf&files_sn=1126"
+            }
+        ]
+    },
+    {
         "date": "2026-12-29",
         "category": "研習",
         "source": "教務處",
@@ -242,14 +256,5 @@
                 "link": "https://www.cmjh.tn.edu.tw/modules/school/index.php?op=tufdl&fn=議會服務學習簡章116寒假.pdf&files_sn=1113"
             }
         ]
-    },
-    {
-        "date": "2026-12-24",
-        "category": "一般",
-        "source": "學務處",
-        "title": "轉知交通部道路交通安全相關教育宣導資源",
-        "url": "https://www.cmjh.tn.edu.tw/modules/school/index.php?department_id=3&zone_id=0&page_id=21&content_id=1245&type=news&from_op=all_news",
-        "content": "<div class=\"flex-items\" id=\"print_content\">\n<p>一、依據教育部 115 年 12 月 17 日臺教社(一)字第 1150130451 號函辦理。</p>\n<p>二、為落實推廣道路安全觀念，交通部持續製作多元化教育宣導素材，請本市各級學校、教師及家長多加運用，並於親師生相關群組廣為宣導：</p>\n<p>(一)近期完成「機車安全記憶搜查隊」線上翻牌遊戲：</p>\n<ul class=\"list-unstyled\">\n<li>１、遊戲入口一：請至<a href=\"https://168.motc.gov.tw/\">交通安全入口網</a>，點選「玩遊戲學道安」，再點選「機車安全記憶搜查隊」。</li>\n<li>２、遊戲入口二：由<a href=\"https://motomatch.yam.com/\" title=\"機車安全記憶搜查隊活動專屬網址\">「機車安全記憶搜查隊」活動專屬網址</a>進入。</li>\n<li>３、活動期間：2026 年 11 月 30 日（一）至 2027 年 1 月 10 日（日）止（活動結束後遊戲仍持續開放使用，惟不再辦理抽獎活動）。</li>\n</ul>\n<p>(二)另有多款互動遊戲持續開放運用（例如交通尋寶大冒險、交通消消樂及交通安全保衛戰等），路徑：請至<a href=\"https://168.motc.gov.tw/\">交通安全入口網</a>，點選「玩遊戲學道安」。</p>\n<p>(三)其餘道路安全宣導資源（如單圖、影片、懶人包等），已同步建置於<a href=\"https://168.motc.gov.tw/\">交通安全入口網</a>（路徑：點選「教材文宣」）。</p>\n</div>",
-        "attachments": []
     }
 ]
