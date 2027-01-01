@@ -1,35 +1,4 @@
 {
-    "last_updated": "2026-12-31 10:13:39",
-    "items": [
-        {
-            "category": "主食",
-            "name": "糙米飯",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1409626202144959"
-        },
-        {
-            "category": "主菜",
-            "name": "蕃茄炒蛋",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1409899218224580"
-        },
-        {
-            "category": "副菜",
-            "name": "醬香炒滷味",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1763970644009953"
-        },
-        {
-            "category": "蔬菜",
-            "name": "蒜苗高麗",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1456297569200013"
-        },
-        {
-            "category": "湯品",
-            "name": "玉米濃湯",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1409898734221886"
-        },
-        {
-            "category": "附餐",
-            "name": "椪柑",
-            "image": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796023055069745"
-        }
-    ]
+    "last_updated": "2027-01-01 10:29:22",
+    "items": []
 }
